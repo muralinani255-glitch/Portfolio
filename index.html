@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Murali Krishna Vanga — SAP BW/4HANA Developer specializing in data warehousing, ETL development, HANA modeling, and enterprise BI solutions at Tata Consultancy Services." />
+  <meta name="author" content="Murali Krishna Vanga" />
+  <meta name="theme-color" content="#00C6FF" />
+  <meta property="og:title" content="Murali Krishna Vanga — SAP BW/4HANA Developer" />
+  <meta property="og:type" content="website" />
+  <meta property="og:description" content="SAP BW/4HANA Developer with 3.8 years of experience in data warehousing, ETL, HANA modeling, and enterprise BI solutions." />
+  <meta property="og:image" content="YOUR_IMAGE_URL_HERE" />
+  <link rel="icon" href="YOUR_IMAGE_URL_HERE" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+  <title>Murali Krishna Vanga — SAP BW/4HANA Developer</title>
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<style>
+:root{
+  --bg:#04080f;--bg2:#060d19;--bg3:#081224;--card:#091525;
+  --cyan:#00C6FF;--cyan2:#00f2ff;--cyan-glow:rgba(0,198,255,.18);
+  --cyan-dim:rgba(0,198,255,.07);--cyan-border:rgba(0,198,255,.2);
+  --text:#e8f4ff;--text-2:#7a9abb;--text-3:#3a5a7a;
+  --ff-d:'Syne',system-ui,sans-serif;--ff-b:'Outfit',system-ui,sans-serif;
+  --r:12px;--ease:cubic-bezier(.4,0,.2,1)
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--ff-b);font-weight:300;line-height:1.75;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{cursor:pointer;border:none;background:none;font-family:inherit}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 2rem}
+
+/* Reveal animations */
+.rv{opacity:0;transform:translateY(30px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rl{opacity:0;transform:translateX(-30px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
+.rl.in{opacity:1;transform:none}
+.rr{opacity:0;transform:translateX(30px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
+.rr.in{opacity:1;transform:none}
+.sg>*{opacity:0;transform:translateY(18px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.sg.in>*:nth-child(1){opacity:1;transform:none;transition-delay:.04s}
+.sg.in>*:nth-child(2){opacity:1;transform:none;transition-delay:.12s}
+.sg.in>*:nth-child(3){opacity:1;transform:none;transition-delay:.20s}
+.sg.in>*:nth-child(4){opacity:1;transform:none;transition-delay:.28s}
+.sg.in>*:nth-child(5){opacity:1;transform:none;transition-delay:.36s}
+.sg.in>*:nth-child(6){opacity:1;transform:none;transition-delay:.44s}
+.sg.in>*:nth-child(7){opacity:1;transform:none;transition-delay:.52s}
+.sg.in>*:nth-child(8){opacity:1;transform:none;transition-delay:.60s}
+
+/* Section chrome */
+.sec-tag{display:flex;align-items:center;gap:.9rem;margin-bottom:2.5rem}
+.sec-tag span{font-size:.68rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--cyan);font-family:var(--ff-d)}
+.sec-tag::after{content:'';flex:1;height:1px;background:linear-gradient(to right,var(--cyan-border),transparent)}
+.sh{font-family:var(--ff-d);font-size:clamp(2rem,5vw,3.4rem);font-weight:700;line-height:1.1;margin-bottom:1.5rem}
+.sh em{font-style:normal;color:var(--cyan)}
+section{padding:6rem 0}
+
+/* Grid backgrounds */
+body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(0,198,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(0,198,255,.025) 1px,transparent 1px);background-size:60px 60px;pointer-events:none;z-index:0}
+
+/* Buttons */
+.btn-g{display:inline-flex;align-items:center;gap:.5rem;background:var(--cyan);color:var(--bg);font-size:.8rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:.85rem 2rem;border-radius:4px;font-family:var(--ff-d);transition:background .3s,transform .3s,box-shadow .3s}
+.btn-g:hover{background:var(--cyan2);transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,198,255,.3)}
+.btn-o{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--cyan-border);color:var(--text);font-size:.8rem;font-weight:400;letter-spacing:.1em;text-transform:uppercase;padding:.85rem 2rem;border-radius:4px;transition:all .3s}
+.btn-o:hover{border-color:var(--cyan);color:var(--cyan);background:var(--cyan-dim);transform:translateY(-2px)}
+
+/* NAV */
+#nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:1.2rem 0;transition:background .4s,box-shadow .4s}
+#nav.sc{background:rgba(4,8,15,.95);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 1px 0 var(--cyan-border)}
+.ni{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}
+.nl{font-family:var(--ff-d);font-size:1.3rem;font-weight:800;letter-spacing:.04em;color:var(--cyan)}
+.nu{display:flex;gap:1.9rem;align-items:center}
+.nu a{font-size:.74rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--text-2);transition:color .25s;font-family:var(--ff-d)}
+.nu a:hover,.nu a.act{color:var(--cyan)}
+.nu .nc{color:var(--bg)!important;background:var(--cyan);padding:.45rem 1.2rem;border-radius:4px;transition:background .3s,transform .3s!important}
+.nu .nc:hover{background:var(--cyan2)!important;transform:translateY(-1px)}
+.bg{display:none;flex-direction:column;gap:5px;padding:4px}
+.bg span{display:block;width:22px;height:1.5px;background:var(--text);transition:.3s}
+
+/* HERO */
+#hero{min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;padding:7rem 0 4rem}
+#hcv{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hg{position:relative;z-index:1;display:grid;grid-template-columns:1fr auto;gap:4rem;align-items:center;width:100%}
+.hp{display:inline-flex;align-items:center;gap:.55rem;border:1px solid var(--cyan-border);background:var(--cyan-dim);padding:.38rem 1rem;border-radius:100px;font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);margin-bottom:1.5rem;font-family:var(--ff-d)}
+.hp::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--cyan);animation:dp 2s infinite}
+@keyframes dp{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
+.hn{font-family:var(--ff-d);font-size:clamp(2.8rem,7vw,5.8rem);font-weight:800;line-height:1.0;margin-bottom:.6rem;letter-spacing:-.02em}
+.hn b{font-weight:800;background:linear-gradient(135deg,var(--cyan) 0%,var(--cyan2) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.ht{font-family:var(--ff-d);font-size:clamp(1rem,2.5vw,1.45rem);font-weight:500;color:var(--text-2);margin-bottom:1.5rem;min-height:2.2em;letter-spacing:.01em}
+.tc{color:var(--cyan);animation:bl 1s step-end infinite}
+@keyframes bl{0%,100%{opacity:1}50%{opacity:0}}
+.hb{font-size:.95rem;color:var(--text-2);max-width:480px;margin-bottom:2.2rem;line-height:1.85}
+.hbt{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.hsc{display:flex;gap:.75rem}
+.hsc a{width:36px;height:36px;border:1px solid var(--cyan-border);border-radius:7px;display:flex;align-items:center;justify-content:center;color:var(--text-2);transition:all .3s}
+.hsc a:hover{border-color:var(--cyan);color:var(--cyan);background:var(--cyan-dim);transform:translateY(-2px)}
+.hst{display:flex;gap:2.5rem;margin-top:2.2rem;padding-top:2rem;border-top:1px solid var(--cyan-border);flex-wrap:wrap}
+.sn{font-family:var(--ff-d);font-size:2.1rem;font-weight:700;color:var(--cyan);line-height:1}
+.sl{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-3);margin-top:.25rem;font-family:var(--ff-d)}
+
+/* Profile image */
+.hw{position:relative;flex-shrink:0}
+.rw{width:300px;height:300px;border-radius:50%;padding:3px;background:conic-gradient(var(--cyan),var(--cyan2),transparent,var(--cyan));animation:sp 10s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.ri{width:100%;height:100%;border-radius:50%;overflow:hidden;background:var(--bg3);animation:spr 10s linear infinite}
+@keyframes spr{to{transform:rotate(-360deg)}}
+.ri img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.hchip{position:absolute;bottom:-1rem;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--card);border:1px solid var(--cyan-border);padding:.6rem 1.25rem;border-radius:100px;font-size:.72rem;color:var(--text-2);letter-spacing:.06em}
+.hchip strong{color:var(--cyan)}
+
+/* ABOUT */
+#about{background:var(--bg2);position:relative;z-index:1}
+.ag{display:grid;grid-template-columns:1fr 1.35fr;gap:5rem;align-items:center}
+.aiw{position:relative}
+.aiw img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center top;border-radius:var(--r);filter:grayscale(20%);transition:filter .4s}
+.aiw:hover img{filter:grayscale(0%)}
+.aiw::after{content:'';position:absolute;inset:-1px;border-radius:calc(var(--r)+1px);background:linear-gradient(160deg,var(--cyan-border) 0%,transparent 55%);z-index:-1;pointer-events:none}
+.abadge{position:absolute;bottom:1.75rem;right:-1.5rem;background:var(--cyan);color:var(--bg);padding:.9rem 1.1rem;border-radius:var(--r);text-align:center;box-shadow:0 8px 32px rgba(0,198,255,.35);min-width:110px}
+.abadge .n{font-family:var(--ff-d);font-size:2.1rem;font-weight:700;line-height:1}
+.abadge .l{font-size:.62rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;margin-top:.25rem;font-family:var(--ff-d)}
+.al{font-family:var(--ff-d);font-size:1.25rem;font-weight:500;line-height:1.65;margin-bottom:1.25rem}
+.ap{font-size:.9rem;color:var(--text-2);margin-bottom:1.1rem;line-height:1.85}
+.am{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.75rem 0}
+.aml{font-size:.63rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan);margin-bottom:.25rem;font-family:var(--ff-d)}
+.amv{font-size:.875rem;color:var(--text)}
+.lr{display:flex;gap:.5rem;flex-wrap:wrap}
+.lt{border:1px solid var(--cyan-border);border-radius:100px;padding:.18rem .75rem;font-size:.75rem;color:var(--text-2)}
+
+/* SKILLS */
+#skills{position:relative;z-index:1}
+.skg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.1rem}
+.skc{background:var(--card);border:1px solid rgba(0,198,255,.07);border-radius:var(--r);padding:1.6rem 1.4rem;text-align:center;transition:border-color .3s,transform .3s,box-shadow .3s,background .3s;cursor:default;position:relative;overflow:hidden}
+.skc::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--cyan),var(--cyan2));opacity:0;transition:opacity .3s}
+.skc:hover{border-color:var(--cyan);transform:translateY(-5px);box-shadow:0 12px 36px rgba(0,198,255,.1);background:rgba(0,198,255,.04)}
+.skc:hover::before{opacity:1}
+.ski{font-size:2.1rem;margin-bottom:.9rem;display:block;line-height:1}
+.skn{font-family:var(--ff-d);font-size:1rem;font-weight:600;color:var(--text);margin-bottom:.3rem}
+.sks{font-size:.74rem;color:var(--text-2);letter-spacing:.04em}
+
+/* EXPERIENCE */
+#experience{background:var(--bg2);position:relative;z-index:1}
+.tl{position:relative;padding-left:1.8rem}
+.tl::before{content:'';position:absolute;left:0;top:8px;bottom:0;width:1px;background:linear-gradient(to bottom,var(--cyan),rgba(0,198,255,.04))}
+.ti{position:relative;padding-bottom:3.5rem}
+.ti:last-child{padding-bottom:0}
+.td{position:absolute;left:-7.5px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px var(--bg2),0 0 20px rgba(0,198,255,.55)}
+.tda{animation:ag 2.2s ease-in-out infinite}
+@keyframes ag{0%,100%{box-shadow:0 0 0 4px var(--bg2),0 0 16px rgba(0,198,255,.5)}50%{box-shadow:0 0 0 4px var(--bg2),0 0 32px rgba(0,198,255,.95)}}
+.tp{display:inline-flex;align-items:center;font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);background:var(--cyan-dim);border:1px solid var(--cyan-border);padding:.22rem .8rem;border-radius:100px;margin-bottom:.9rem;font-family:var(--ff-d)}
+.tc2{font-size:.8rem;color:var(--text-2);margin-bottom:.3rem;letter-spacing:.04em}
+.tr{font-family:var(--ff-d);font-size:1.55rem;font-weight:700;color:var(--text);line-height:1.2;margin-bottom:1.1rem}
+.tcard{background:var(--card);border:1px solid rgba(0,198,255,.07);border-left:2px solid var(--cyan);border-radius:0 var(--r) var(--r) 0;padding:1.4rem 1.6rem}
+.tcat{font-family:var(--ff-d);font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin:1.2rem 0 .6rem;opacity:.7}
+.tcat:first-child{margin-top:0}
+.tcard li{font-size:.875rem;color:var(--text-2);padding-left:1.1rem;position:relative;line-height:1.7;margin-bottom:.55rem}
+.tcard li:last-child{margin-bottom:0}
+.tcard li::before{content:'';position:absolute;left:0;top:.68em;width:4px;height:4px;border-radius:50%;background:var(--cyan)}
+.tcard li strong{color:var(--text);font-weight:500}
+
+/* EDUCATION */
+#education{position:relative;z-index:1}
+.eg{display:flex;flex-direction:column;gap:1.1rem}
+.ec{background:var(--card);border:1px solid rgba(0,198,255,.07);border-top:2px solid var(--cyan-border);border-radius:var(--r);padding:1.65rem 2rem;display:grid;grid-template-columns:auto 1fr auto;gap:1.2rem;align-items:center;transition:border-top-color .3s,transform .3s}
+.ec:hover{border-top-color:var(--cyan);transform:translateX(5px)}
+.ei{font-size:1.75rem;width:52px;height:52px;background:var(--cyan-dim);border:1px solid var(--cyan-border);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ed{font-family:var(--ff-d);font-size:1.1rem;font-weight:600;color:var(--text);margin-bottom:.3rem}
+.ein{font-size:.82rem;color:var(--text-2)}
+.eloc{font-size:.75rem;color:var(--text-3);margin-top:.15rem}
+.em{text-align:right;flex-shrink:0}
+.ey{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);margin-bottom:.5rem;font-family:var(--ff-d)}
+.eg2{display:inline-block;font-size:.74rem;font-weight:500;padding:.22rem .7rem;background:var(--cyan-dim);border:1px solid var(--cyan-border);border-radius:100px;color:var(--cyan)}
+
+/* CERTIFICATIONS */
+#certifications{background:var(--bg2);position:relative;z-index:1}
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.1rem}
+.cc{background:var(--card);border:1px solid rgba(0,198,255,.07);border-radius:var(--r);padding:1.75rem;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.cc::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--cyan),var(--cyan2))}
+.cc:hover{transform:translateY(-5px);box-shadow:0 16px 48px rgba(0,0,0,.5)}
+.ci{font-size:2rem;margin-bottom:1rem}
+.cn{font-family:var(--ff-d);font-size:1.05rem;font-weight:600;color:var(--text);line-height:1.35;margin-bottom:.5rem}
+.cb{font-size:.78rem;color:var(--text-2);margin-bottom:.6rem}
+.cid{font-size:.7rem;color:var(--text-3);font-family:monospace;letter-spacing:.04em}
+
+/* CONTACT */
+#contact{background:var(--bg2);position:relative;z-index:1}
+.ctg{display:grid;grid-template-columns:1fr 1.5fr;gap:5rem;align-items:start}
+.cti h3{font-family:var(--ff-d);font-size:1.9rem;font-weight:700;margin-bottom:.9rem;line-height:1.2}
+.cti p{font-size:.88rem;color:var(--text-2);line-height:1.85;margin-bottom:2rem}
+.cits{display:flex;flex-direction:column;gap:1rem}
+.citm{display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;background:var(--card);border:1px solid rgba(0,198,255,.07);border-radius:var(--r);transition:border-color .3s}
+.citm:hover{border-color:var(--cyan-border)}
+.cico{width:38px;height:38px;border-radius:8px;background:var(--cyan-dim);border:1px solid var(--cyan-border);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--cyan)}
+.cico svg{width:16px;height:16px}
+.clbl{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:var(--text-3);margin-bottom:.18rem;font-family:var(--ff-d)}
+.cval{font-size:.875rem;color:var(--text)}
+.cf{display:flex;flex-direction:column;gap:1.15rem}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:1.15rem}
+.fg{display:flex;flex-direction:column;gap:.45rem}
+.fg label{font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--text-2);font-family:var(--ff-d)}
+.fg input,.fg textarea,.fg select{background:var(--card);border:1px solid rgba(0,198,255,.1);border-radius:8px;padding:.82rem 1rem;color:var(--text);font-family:var(--ff-b);font-size:.88rem;outline:none;transition:border-color .25s,box-shadow .25s;resize:none}
+.fg input::placeholder,.fg textarea::placeholder{color:var(--text-3)}
+.fg input:focus,.fg textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(0,198,255,.09)}
+.fg textarea{min-height:138px}
+.fsb{align-self:flex-start;background:var(--cyan);color:var(--bg);font-family:var(--ff-d);font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.88rem 2.4rem;border-radius:4px;transition:background .3s,transform .3s,box-shadow .3s}
+.fsb:hover{background:var(--cyan2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,198,255,.3)}
+.fsb:active{transform:translateY(0)}
+.fsb:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.fsc{display:none;padding:1rem;background:rgba(0,198,255,.07);border:1px solid var(--cyan-border);border-radius:8px;font-size:.88rem;color:var(--cyan);text-align:center}
+.ferr{display:none;padding:1rem;background:rgba(255,60,60,.07);border:1px solid rgba(255,60,60,.3);border-radius:8px;font-size:.88rem;color:#ff6060;text-align:center}
+
+/* FOOTER */
+footer{padding:2.5rem 0;border-top:1px solid var(--cyan-border);position:relative;z-index:1}
+.fi{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.fc{font-size:.78rem;color:var(--text-3)}
+.fl{display:flex;gap:1.5rem}
+.fl a{font-size:.76rem;color:var(--text-3);transition:color .25s}
+.fl a:hover{color:var(--cyan)}
+
+/* RESPONSIVE */
+@media(max-width:980px){
+  .hg{grid-template-columns:1fr;text-align:center}
+  .hw{display:flex;justify-content:center;order:-1}
+  .rw{width:240px;height:240px}
+  .hb{margin:0 auto 2.2rem}
+  .hbt,.hsc,.hst{justify-content:center}
+  .ag{grid-template-columns:1fr;gap:3rem}
+  .abadge{right:.5rem}
+  .ctg{grid-template-columns:1fr;gap:3rem}
+  .nu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:rgba(4,8,15,.98);padding:1.5rem 2rem;gap:1.2rem;border-bottom:1px solid var(--cyan-border);backdrop-filter:blur(20px)}
+  .nu.open{display:flex}
+  .bg{display:flex}
+  .ec{grid-template-columns:auto 1fr;gap:1rem}
+  .em{grid-column:1/-1;text-align:left;display:flex;gap:1rem;align-items:center}
+  .ey{margin-bottom:0}
+}
+@media(max-width:600px){
+  .fr{grid-template-columns:1fr}
+  .am{grid-template-columns:1fr}
+  section{padding:4rem 0}
+  .rw{width:200px;height:200px}
+  .abadge{position:relative;right:auto;bottom:auto;margin-top:1rem;display:inline-block}
+  .hst{gap:1.5rem}
+}
+
+/* reCAPTCHA */
+.g-recaptcha{margin:.5rem 0}
+</style>
+</head>
+<body>
+
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <div class="wrap ni">
+    <a href="#hero" class="nl" aria-label="Go to top">MK Vanga</a>
+    <ul class="nu" id="nul" role="list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact" class="nc">Contact</a></li>
+    </ul>
+    <button class="bg" id="bgr" aria-label="Toggle menu" aria-expanded="false" aria-controls="nul">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero" aria-label="Introduction">
+  <canvas id="hcv" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="hg">
+      <div class="rv">
+        <div class="hp">Open to Opportunities</div>
+        <h1 class="hn">Murali Krishna<br /><b>Vanga</b></h1>
+        <p class="ht" id="typed" aria-live="polite"></p>
+        <p class="hb">SAP BW/4HANA Developer with 3.8 years at TCS — architecting data warehouses, engineering ETL pipelines, and delivering enterprise BI solutions across SAP FI, SD, and MM modules.</p>
+        <div class="hbt">
+          <a href="#contact" class="btn-g">Get in Touch</a>
+          <a href="#experience" class="btn-o">View Experience</a>
+        </div>
+        <nav aria-label="Social links"><div class="hsc">
+          <a href="https://www.linkedin.com/in/murali-krishna-vanga/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="mailto:muralinani255@gmail.com" aria-label="Send email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+          <a href="tel:+918886916360" aria-label="Call">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.38 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.53a16 16 0 0 0 6.29 6.29l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+        </div></nav>
+        <div class="hst" aria-label="Key stats">
+          <div><div class="sn" data-target="3" data-suffix=".8+">0</div><div class="sl">Yrs Experience</div></div>
+          <div><div class="sn" data-target="100" data-suffix="%">0</div><div class="sl">L2/L3 SLA Met</div></div>
+          <div><div class="sn" data-target="3" data-suffix="">0</div><div class="sl">SAP Modules</div></div>
+          <div><div class="sn" data-target="5" data-suffix="+">0</div><div class="sl">Key Tech Skills</div></div>
+        </div>
+      </div>
+      <div class="hw rr">
+        <div class="rw" aria-hidden="true">
+          <div class="ri">
+            <img src="YOUR_IMAGE_URL_HERE" alt="Murali Krishna Vanga" width="300" height="300" loading="eager" />
+          </div>
+        </div>
+        <div class="hchip" aria-hidden="true"><strong>SAP BW/4HANA Developer</strong> · TCS</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div class="sec-tag rv"><span>About Me</span></div>
+    <div class="ag">
+      <div class="aiw rl">
+        <img src="YOUR_IMAGE_URL_HERE" alt="Murali Krishna Vanga — profile photo" width="600" height="800" loading="lazy" />
+        <div class="abadge" aria-hidden="true"><div class="n">3.8</div><div class="l">Years at TCS</div></div>
+      </div>
+      <div class="rr">
+        <h2 class="sh" id="about-h">Engineering data,<br /><em>delivering insights</em></h2>
+        <p class="al">SAP BW/4HANA Developer with deep expertise in enterprise data warehousing, ETL development, and HANA-native analytics.</p>
+        <p class="ap">I specialize in architecting end-to-end data models using CompositeProviders, aDSOs, and Open ODS Views — translating complex business requirements into performant, reliable BI solutions across SAP FI, SD, and MM modules.</p>
+        <p class="ap">Beyond core BW development, I bring expertise in production support and system stability — delivering L2/L3 support, resolving data load failures, and maintaining process chains that business-critical reporting depends on.</p>
+        <div class="am" role="list" aria-label="Personal details">
+          <div role="listitem"><div class="aml">Current Role</div><div class="amv">SAP BW/4HANA Developer</div></div>
+          <div role="listitem"><div class="aml">Company</div><div class="amv">Tata Consultancy Services</div></div>
+          <div role="listitem"><div class="aml">Location</div><div class="amv">Hyderabad, Telangana, India</div></div>
+          <div role="listitem"><div class="aml">Education</div><div class="amv">B.E. — JNTU Hyderabad</div></div>
+          <div role="listitem"><div class="aml">Phone</div><div class="amv">+91 88869 16360</div></div>
+          <div role="listitem"><div class="aml">Languages</div><div class="lr"><span class="lt">English</span><span class="lt">Telugu</span><span class="lt">Hindi</span></div></div>
+        </div>
+        <a href="mailto:muralinani255@gmail.com" class="btn-g">Send a Message</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" aria-labelledby="skills-h">
+  <div class="wrap">
+    <div class="sec-tag rv"><span>Skills &amp; Tools</span></div>
+    <h2 class="sh rv" id="skills-h">Technical <em>expertise</em></h2>
+    <div class="skg sg" role="list">
+      <div class="skc" role="listitem"><span class="ski" aria-hidden="true">🏗️</span><div class="skn">BW/4HANA Modeling</div><div class="sks">CompositeProvider · aDSO · Open ODS View</div></div>
+      <div class="skc" role="listitem"><span class="ski" aria-hidden="true">🔷</span><div class="skn">HANA Studio</div><div class="sks">Calc · Analytic · Attribute Views</div></div>
+      <div class="skc" role="listitem"><span class="ski" aria-hidden="true">⚙️</span><div class="skn">ETL Development</div><div class="sks">InfoPackage · DTP · Transformation · DataSource</div></div>
+      <div class="skc" role="listitem"><span class="ski" aria-hidden="true">🔗</span><div class="skn">SAP BODS</div><div class="sks">SAP &amp; Non-SAP Data Integration</div></div>
+      <div class="skc" role="listitem"><span class="ski" aria-hidden="true">📊</span><div class="skn">BEx &amp; Datasphere</div><div class="sks">Query Designer · Stories · Analysis for Office</div></div>
+      <div class="skc" role="listitem"><span class="ski" aria-hidden="true">🛠️</span><div class="skn">Production Support</div><div class="sks">L2/L3 · Process Chains · ServiceNow</div></div>
+      <div class="skc" role="listitem"><span class="ski" aria-hidden="true">💡</span><div class="skn">Performance Tuning</div><div class="sks">Partitioning · Indexing · Query Optimization</div></div>
+      <div class="skc" role="listitem"><span class="ski" aria-hidden="true">🖥️</span><div class="skn">SQL &amp; ABAP</div><div class="sks">BW Routines · Data Transformation Logic</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <div class="sec-tag rv"><span>Career</span></div>
+    <h2 class="sh rv" id="exp-h">Work <em>experience</em></h2>
+    <div class="tl">
+      <div class="ti rv">
+        <div class="td tda" aria-hidden="true"></div>
+        <div class="tp">May 2022 — Present</div>
+        <div class="tc2">Tata Consultancy Services (TCS) — Hyderabad, Synergy Park</div>
+        <div class="tr">SAP BW/4HANA Developer</div>
+        <div class="tcard">
+          <div class="tcat">Data Modeling &amp; Architecture</div>
+          <ul>
+            <li><strong>CompositeProviders, aDSOs &amp; Open ODS Views</strong> — architected end-to-end data models in SAP BW on HANA enabling unified reporting across SAP and non-SAP data sources.</li>
+            <li><strong>HANA View development</strong> — designed Attribute, Analytic, and Calculation Views in SAP HANA Studio to build optimized analytical reporting layers.</li>
+          </ul>
+          <div class="tcat">ETL Development &amp; Integration</div>
+          <ul>
+            <li><strong>Multi-source ETL pipelines</strong> — engineered flows using DataSources, InfoPackages, Transformations, and DTPs integrating SAP FI, SD, and MM modules.</li>
+            <li><strong>SAP BODS integration</strong> — connected SAP and non-SAP data sources, delivering consolidated reporting structures across business units.</li>
+            <li><strong>Transformation &amp; DTP maintenance</strong> — enhanced pipelines to ensure reliable, high-performance data loading across production process chains.</li>
+          </ul>
+          <div class="tcat">Reporting &amp; Analytics</div>
+          <ul>
+            <li><strong>BEx &amp; Datasphere</strong> — developed BEx queries and SAP Datasphere analytical stories delivering actionable insights to business stakeholders.</li>
+            <li><strong>Self-service reporting</strong> — leveraged Datasphere connection management and graphical story builders to enable business-driven reporting.</li>
+          </ul>
+          <div class="tcat">Performance &amp; Production Support</div>
+          <ul>
+            <li><strong>HANA optimization</strong> — applied partitioning, indexing, and Calculation View tuning to reduce query runtime and improve data load performance.</li>
+            <li><strong>L2/L3 support on SAP BW 7.5</strong> — diagnosed and resolved data load failures, transformation errors, and process chain disruptions maintaining data reliability for business-critical reports.</li>
+            <li><strong>ServiceNow incident management</strong> — resolved tickets in line with SLA commitments, ensuring minimal business disruption.</li>
+            <li><strong>System upgrades &amp; migrations</strong> — participated in post-migration validations, ensuring data integrity and performance parity across environments.</li>
+          </ul>
+          <div class="tcat">Stakeholder &amp; Agile Delivery</div>
+          <ul>
+            <li><strong>Requirements gathering</strong> — partnered with stakeholders to translate business needs into technical design specifications.</li>
+            <li><strong>Agile/Scrum</strong> — contributed to sprint planning, reviews, and retrospectives across onshore and offshore teams.</li>
+            <li><strong>Technical documentation &amp; UAT</strong> — authored test scripts, design docs, and maintained delivery governance records.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" aria-labelledby="edu-h">
+  <div class="wrap">
+    <div class="sec-tag rv"><span>Education</span></div>
+    <h2 class="sh rv" id="edu-h">Academic <em>background</em></h2>
+    <div class="eg sg">
+      <div class="ec">
+        <div class="ei" aria-hidden="true">🎓</div>
+        <div><div class="ed">Bachelor of Engineering (B.E.)</div><div class="ein">Jawaharlal Nehru Technological University</div><div class="eloc">Hyderabad, Telangana, India</div></div>
+        <div class="em"><div class="ey">Completed</div><span class="eg2">Engineering</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" aria-labelledby="cert-h">
+  <div class="wrap">
+    <div class="sec-tag rv"><span>Certifications</span></div>
+    <h2 class="sh rv" id="cert-h">Professional <em>credentials</em></h2>
+    <div class="cg sg">
+      <div class="cc"><div class="ci" aria-hidden="true">🔷</div><div class="cn">SAP BW/4HANA — Core Development</div><div class="cb">SAP Learning / Tata Consultancy Services</div><div class="cid">Hands-on BW/4HANA project experience · 3.8 yrs</div></div>
+      <div class="cc"><div class="ci" aria-hidden="true">⚙️</div><div class="cn">SAP BW 7.5 Production Support</div><div class="cb">TCS Internal · L2/L3 Certified Support</div><div class="cid">Process chain monitoring &amp; incident management</div></div>
+      <div class="cc"><div class="ci" aria-hidden="true">📊</div><div class="cn">SAP Datasphere &amp; BEx Reporting</div><div class="cb">SAP Platform · Story Development</div><div class="cid">Graphical view · Connection management</div></div>
+      <div class="cc"><div class="ci" aria-hidden="true">🏃</div><div class="cn">Agile / Scrum Methodology</div><div class="cb">Project Delivery · TCS Agile Framework</div><div class="cid">Sprint planning · Cross-functional team delivery</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="sec-tag rv"><span>Contact</span></div>
+    <h2 class="sh rv" id="contact-h">Let's <em>connect</em></h2>
+    <div class="ctg">
+      <div class="rl">
+        <div class="cti">
+          <h3>Open to new opportunities</h3>
+          <p>Looking for a skilled SAP BW/4HANA developer, exploring a technical collaboration, or want to discuss data warehousing challenges — I'd be glad to hear from you.</p>
+        </div>
+        <div class="cits">
+          <a href="mailto:muralinani255@gmail.com" class="citm">
+            <div class="cico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div><div class="clbl">Email</div><div class="cval">muralinani255@gmail.com</div></div>
+          </a>
+          <a href="tel:+918886916360" class="citm">
+            <div class="cico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.38 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.53a16 16 0 0 0 6.29 6.29l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div><div class="clbl">Phone</div><div class="cval">+91 88869 16360</div></div>
+          </a>
+          <a href="https://www.linkedin.com/in/murali-krishna-vanga/" target="_blank" rel="noopener" class="citm">
+            <div class="cico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+            <div><div class="clbl">LinkedIn</div><div class="cval">/in/murali-krishna-vanga</div></div>
+          </a>
+          <div class="citm">
+            <div class="cico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="clbl">Location</div><div class="cval">Hyderabad, Telangana, India</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="rr">
+        <form class="cf" id="cform" novalidate aria-label="Contact form">
+          <div class="fr">
+            <div class="fg"><label for="fn">Your Name</label><input type="text" id="fn" name="name" placeholder="John Smith" required autocomplete="name" /></div>
+            <div class="fg"><label for="fe">Email Address</label><input type="email" id="fe" name="email" placeholder="john@company.com" required autocomplete="email" /></div>
+          </div>
+          <div class="fg"><label for="fs">Subject</label><input type="text" id="fs" name="subject" placeholder="Job Opportunity / Collaboration / Query" /></div>
+          <div class="fg"><label for="fm">Message</label><textarea id="fm" name="message" placeholder="Tell me what you have in mind…" required></textarea></div>
+          <div class="g-recaptcha" data-sitekey="YOUR_RECAPTCHA_SITE_KEY_HERE"></div>
+          <button type="submit" class="fsb">Send Message →</button>
+          <div class="fsc" id="fsc" role="alert">✓ Message sent! I'll get back to you soon.</div>
+          <div class="ferr" id="ferr" role="alert">✗ Something went wrong. Please try again or email directly.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer role="contentinfo">
+  <div class="wrap fi">
+    <p class="fc">© 2026 Murali Krishna Vanga — Built with precision.</p>
+    <nav aria-label="Footer links"><div class="fl">
+      <a href="https://www.linkedin.com/in/murali-krishna-vanga/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:muralinani255@gmail.com">Email</a>
+      <a href="tel:+918886916360">Phone</a>
+    </div></nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* NAV */
+  const nav=document.getElementById('nav');
+  window.addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>50),{passive:true});
+  const bgr=document.getElementById('bgr'),nul=document.getElementById('nul');
+  bgr.addEventListener('click',()=>{const o=nul.classList.toggle('open');bgr.setAttribute('aria-expanded',o);});
+  nul.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nul.classList.remove('open');bgr.setAttribute('aria-expanded',false);}));
+  const secs=document.querySelectorAll('section[id]');
+  const nas=document.querySelectorAll('.nu a[href^="#"]');
+  window.addEventListener('scroll',()=>{let c='';secs.forEach(s=>{if(scrollY>=s.offsetTop-130)c=s.id;});nas.forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+c));},{passive:true});
+
+  /* Reveal */
+  const ro=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');ro.unobserve(x.target);}});},{threshold:.1});
+  document.querySelectorAll('.rv,.rl,.rr,.sg').forEach(el=>ro.observe(el));
+
+  /* Typing */
+  const roles=['SAP BW/4HANA Developer','Data Warehouse Architect','ETL Pipeline Engineer','HANA Analytics Specialist','BEx & Datasphere Expert'];
+  let ri=0,ci=0,del=false;
+  const te=document.getElementById('typed');
+  function tick(){
+    const r=roles[ri];
+    te.innerHTML=(del?r.slice(0,ci-1):r.slice(0,ci+1))+'<span class="tc" aria-hidden="true">|</span>';
+    del?ci--:ci++;
+    if(!del&&ci===r.length){del=true;return setTimeout(tick,2100);}
+    if(del&&ci===0){del=false;ri=(ri+1)%roles.length;}
+    setTimeout(tick,del?48:88);
+  }
+  tick();
+
+  /* Counters */
+  const co=new IntersectionObserver(e=>{e.forEach(x=>{if(!x.isIntersecting)return;const el=x.target,tg=+el.dataset.target,sf=el.dataset.suffix||'';let cur=0;const t=setInterval(()=>{cur=Math.min(cur+tg/45,tg);el.textContent=Math.round(cur)+sf;if(cur>=tg)clearInterval(t);},32);co.unobserve(el);});},{threshold:.5});
+  document.querySelectorAll('[data-target]').forEach(el=>co.observe(el));
+
+  /* Canvas particles */
+  const cv=document.getElementById('hcv'),cx=cv.getContext('2d');
+  let W,H,pts;
+  function rsz(){W=cv.width=window.innerWidth;H=cv.height=document.getElementById('hero').offsetHeight;}
+  function mkp(){pts=Array.from({length:55},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.28,vy:(Math.random()-.5)*.28,r:Math.random()*1.4+.4,a:Math.random()*.5+.1}));}
+  function frm(){
+    cx.clearRect(0,0,W,H);
+    pts.forEach(p=>{
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0)p.x=W;if(p.x>W)p.x=0;if(p.y<0)p.y=H;if(p.y>H)p.y=0;
+      cx.beginPath();cx.arc(p.x,p.y,p.r,0,Math.PI*2);cx.fillStyle=`rgba(0,198,255,${p.a})`;cx.fill();
+    });
+    for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){
+      const dx=pts[i].x-pts[j].x,dy=pts[i].y-pts[j].y,d=Math.sqrt(dx*dx+dy*dy);
+      if(d<110){cx.beginPath();cx.moveTo(pts[i].x,pts[i].y);cx.lineTo(pts[j].x,pts[j].y);cx.strokeStyle=`rgba(0,198,255,${(1-d/110)*.07})`;cx.lineWidth=.6;cx.stroke();}
+    }
+    requestAnimationFrame(frm);
+  }
+  rsz();mkp();frm();
+  window.addEventListener('resize',()=>{rsz();mkp();},{passive:true});
+
+  /* Contact form with Google Apps Script */
+  const form=document.getElementById('cform');
+  const succ=document.getElementById('fsc');
+  const errEl=document.getElementById('ferr');
+  const APPS_SCRIPT_URL='YOUR_APPS_SCRIPT_URL_HERE';
+
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    succ.style.display='none';
+    errEl.style.display='none';
+
+    // reCAPTCHA validation
+    const recap=grecaptcha.getResponse();
+    if(!recap){errEl.textContent='✗ Please complete the reCAPTCHA.';errEl.style.display='block';return;}
+
+    const btn=form.querySelector('.fsb');
+    btn.textContent='Sending…';btn.disabled=true;
+
+    const payload={
+      name:form.querySelector('#fn').value,
+      email:form.querySelector('#fe').value,
+      subject:form.querySelector('#fs').value,
+      message:form.querySelector('#fm').value,
+      recaptcha:recap
+    };
+
+    try{
+      await fetch(APPS_SCRIPT_URL,{method:'POST',body:JSON.stringify(payload)});
+      form.reset();
+      grecaptcha.reset();
+      succ.style.display='block';
+      setTimeout(()=>succ.style.display='none',5000);
+    }catch(err){
+      errEl.style.display='block';
+    }finally{
+      btn.textContent='Send Message →';btn.disabled=false;
+    }
+  });
+})();
+</script>
+</body>
+</html>
